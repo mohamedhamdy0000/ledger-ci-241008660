@@ -75,3 +75,4 @@ for category in $(printf '%s\n' "${!cat_tx[@]}" | sort); do
         "$result"
 
 done
+# CARD_NUMBER=FAKE_TEST_VALUE
